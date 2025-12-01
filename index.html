@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="nav-branding">
+            <h2 class="logo">Explore My Creativity!</h2>
+            <img src="./unnamed.jpg" alt="Innovator Emmanuel Chibuike Nwachukwu Profile Picture" class="profile-pic">
+        </div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#auth">Join/Login</a></li> 
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+    <section id="home" class="home">
+        <h1>Hello, I'm <span>Innovator Investor Emmys Clothing/Autos</span></h1>
+        <p>Aspiring Web Developer | Designer | Creator</p>
+    </section>
+
+    <section id="about" class="about">
+    <h2>About Me</h2>
+    
+    <div class="bio-intro">
+        <p>I am a passionate student learning web development. I enjoy building websites and improving my coding skills.</p>
+        <p>Read my full bio and journey details:</p>
+        <a href="#full-bio" class="bio-button">View Full Bio & Details</a>
+    </div>
+
+    <div id="full-bio" class="full-bio-container">
+        <div class="bio-content">
+            <h3>My Journey: From Student to Developer</h3>
+            <p>I started my web development journey by focusing on the fundamentals: HTML, CSS, and vanilla JavaScript. My goal is to build accessible, high-performance web applications.</p>
+            <p>I am currently focused on mastering modern CSS layout techniques (Grid and Flexbox) and integrating powerful JavaScript libraries to create dynamic user experiences.</p>
+            <p>Beyond coding, I enjoy problem-solving and continually researching new web standards.</p>
+            <a href="#about" class="bio-close">&times; Close Bio</a>
+        </div>
+    </div>
+</section>
+
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        
+        <div class="project-card">
+            <h3>Project One: Responsive Startup Landing Page</h3>
+            <p>A professional, multi-section landing page for a fictional SaaS (Software as a Service) product. This project demonstrates mastery of **responsive design** using CSS Flexbox and Media Queries to ensure a flawless layout on mobile and desktop screens.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project Two: Interactive To-Do List App</h3>
+            <p>A dynamic application built using native **JavaScript** to manage daily tasks. Features include adding new items, marking tasks as completed (DOM manipulation), and persistent storage of tasks using the browser's Local Storage API.</p>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <h2>My Creative Gallery</h2>
+        <div class="gallery-grid">
+            
+            <div class="gallery-item">
+                <img src="./img_5terre.jpg" alt="A random picture of something creative">
+            </div>
+
+            <div class="gallery-item">
+                <img src="./img_foresth.jpg" alt="Another random picture">
+            </div>
+            
+            <div class="gallery-item">
+                <img src="./img_lights.jpg" alt="A third image">
+            </div>
+
+            <div class="gallery-item">
+                <img src="./img_mountains.jpg" alt="A random picture of something creative">
+            </div>
+
+            <div class="gallery-item">
+                <img src="./paris.jpg" alt="Another random picture">
+            </div>
+            <div class="gallery-item">
+                <img src="./images1.jpg" alt="Another random picture">
+            </div>
+            <div class="gallery-item">
+                <img src="./Untitled.jpg" alt="Another random picture">
+            </div>
+            <div class="gallery-item">
+                <img src="./images2.jpg" alt="Another random picture">
+            </div>
+        </div>
+    </section>
+
+    <section id="auth" class="auth">
+        <div class="auth-container">
+            
+            <div class="auth-form login-form">
+                <h2>User Login</h2>
+                <form action="#" method="POST"> 
+                    <div class="input-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" name="email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" name="password" required>
+                    </div>
+                    <button type="submit" class="auth-button">Log In</button>
+                </form>
+                <p>Don't have an account? <a href="#register-link" id="show-register">Register here</a></p>
+            </div>
+            
+            <div class="auth-form register-form hidden">
+                <h2>Register to Join Us</h2>
+                <form action="#" method="POST">
+                    <div class="input-group">
+                        <label for="reg-name">Full Name</label>
+                        <input type="text" id="reg-name" name="name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="reg-email">Email</label>
+                        <input type="email" id="reg-email" name="email" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="reg-password">Password</label>
+                        <input type="password" id="reg-password" name="password" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="reg-confirm">Confirm Password</label>
+                        <input type="password" id="reg-confirm" name="confirm-password" required>
+                    </div>
+                    <button type="submit" class="auth-button">Register</button>
+                </form>
+                <p>Already have an account? <a href="#login-link" id="show-login">Login here</a></p>
+            </div>
+        </div>
+    </section>
+
+<footer>
+        <div class="social-links-container">
+            <a href="https://web.facebook.com/?_rdc=1&_rdr" target="_blank"><img src="./facebook.png"></a>
+            <p>Emmanuel Chibuike Nwachukwu</p>
+
+            <a href="https://www.instagram.com/accounts/login/?hl=en" target="_blank"><img src="./instagram.png"></a>
+            <p>EmmysClothings</p>
+
+            <a href="https://x.com/only1lytafunds?s=21" target="_blank"><img src="twitter.png"></a>
+            <p>Only1LytaFunds</p>
+        </footer>
+
+        <p class="copyright">&copy; 2025 Innovator Emmanuel Chibuike Nwachukwu. All Rights Reserved.</p>
+
+    <script src="assets/js/auth.js"></script> 
+</body>
+</html>
